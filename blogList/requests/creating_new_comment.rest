@@ -1,0 +1,11 @@
+POST http://localhost:3003/api/blogs/68b8b9e4bb818765fcaecbe6/comments
+Content-Type: application/json
+
+{
+    "comment": "Comments-4"
+}
+
+
+
+
+

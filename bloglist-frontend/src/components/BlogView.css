@@ -1,0 +1,44 @@
+.blogViewCard {
+  border: 1px solid black;
+  margin: 10px;
+  padding: 10px;
+}
+
+.addLike::before {
+  /* content: '\&#128077;;'; */
+  content: '👍';
+  /* content: '\f00c'; */
+  font-family: 'Font Awesome 5 Free';
+  font-weight: 900;
+  font-size: 1em;
+  margin-right: 0.5em;
+}
+
+.addLike {
+  margin: 10px;
+  padding: 5px 10px;
+  border: none;
+  background-color: lightgreen;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.addCommentInput {
+  padding: 6px;
+}
+
+.addComment::before {
+  content: '+';
+  font-family: 'Font Awesome 5 Free';
+  font-weight: 900;
+  font-size: 1.5em;
+  margin-right: 0.5em;
+}
+
+.addComment {
+  margin: 10px;
+  padding: 5px 10px;
+  border: none;
+  background-color: lightblue;
+  border-radius: 5px;
+}
